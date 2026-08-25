@@ -1,0 +1,28 @@
+/* ClipFlow 设计 Token — 对齐 docs/UI设计.md v0.1（深色主题） */
+:root {
+  --bg-base: #0F1115;
+  --bg-panel: #171A21;
+  --bg-elev: #1F232B;
+  --border: #2A2F3A;
+  --text-strong: #E6E9EF;
+  --text-muted: #9AA3B2;
+  --accent: #5B8CFF;
+  --success: #34D399;
+  --danger: #F87171;
+  --radius: 10px;
+  --font: Inter, "Noto Sans SC", system-ui, -apple-system, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  background: var(--bg-base);
+  color: var(--text-strong);
+  font-size: 14px;
+}
+
+button {
+  font-family: inherit;
+}

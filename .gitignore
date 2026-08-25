@@ -31,5 +31,6 @@ Thumbs.db
 npm-debug.log*
 
 # Binary assets (downloaded at build time)
+binaries/
 src-tauri/binaries/ffmpeg*
 src-tauri/binaries/mp4box*
